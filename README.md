@@ -1,5 +1,7 @@
 # Linear independence of factorial divisor sums
 
+The maintained edition is in [factorial-series/mixed-factorial-divisor-sums](https://github.com/twinheterodox/factorial-series/tree/main/mixed-factorial-divisor-sums). [Read the paper](https://github.com/twinheterodox/factorial-series/blob/main/mixed-factorial-divisor-sums/output/pdf/mixed-factorial-divisor-sums.pdf) or open the collection for its source and verification files.
+
 **twinheterodox**<br>
 Prepared with Codex
 
